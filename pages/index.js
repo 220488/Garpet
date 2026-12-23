@@ -1,8 +1,16 @@
-import Head from 'next/head';
-import styles from '../styles/Home.module.css';
-import Homepage from './homePage'
+import Head from "next/head";
+import styles from "../styles/Home.module.css";
+import Homepage from "./homePage";
 
-export default function Home() {
+/**
+ * type RouteObject
+ * path
+ * element
+ * loader
+ * children
+ * @returns
+ */
+export default function App() {
   return (
     <div className={styles.container}>
       <Head>
@@ -71,5 +79,5 @@ export default function Home() {
         }
       `}</style>
     </div>
-  )
+  );
 }

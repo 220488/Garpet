@@ -16,26 +16,20 @@ const GarpetCover = () => {
 
   const intervalIdRef = useRef(null)
 
-  const garpetMouseEnterHandler = useCallback((e) => {
-    console.log("e", e);
+  const mouseEnterHandler = useCallback(() => {
     setIsSockDisplay(true)
-    // setSockPosition({
-    //   x: e.screenX,
-    //   y: e.screenY
-    // })
     intervalIdRef.current = setInterval(() => {
       setRotateAngle(cur => cur + 0.1)
     }, 10)
   }, [])
 
-  const garpetMouseLeaveHandler = useCallback(() => {
+  const mouseLeaveHandler = useCallback(() => {
     clearInterval(intervalIdRef.current)
     intervalIdRef.current = null
     setIsSockDisplay(false)
   }, [])
 
-  const garpetMouseMoveHandler = useCallback((e) => {
-    console.log("move", e);
+  const mouseMoveHandler = useCallback((e) => {
     setSockPosition({
       x: e.clientX,
       y: e.clientY
@@ -56,9 +50,9 @@ const GarpetCover = () => {
         width={500}
         alt="yufan's garpet"
         className={styles["img-garpet"]}
-        onMouseEnter={garpetMouseEnterHandler}
-        onMouseLeave={garpetMouseLeaveHandler}
-        onMouseMove={garpetMouseMoveHandler}
+        onMouseEnter={mouseEnterHandler}
+        onMouseLeave={mouseLeaveHandler}
+        onMouseMove={mouseMoveHandler}
         style={{
           rotate: `${rotateAngle}deg`,
           zIndex: 9

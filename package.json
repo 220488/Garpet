@@ -8,9 +8,11 @@
   "dependencies": {
     "next": "latest",
     "react": "18.2.0",
-    "react-dom": "18.2.0"
+    "react-dom": "18.2.0",
+    "react-router-dom": "^6.22.1"
   },
   "devDependencies": {
+    "@eslint/create-config": "0.4.6",
     "@types/node": "20.5.1",
     "@types/react": "18.2.20",
     "typescript": "5.1.6"
